@@ -20,5 +20,7 @@
     "spectral analysis",
     "cross-validation",
     "reproducibility"
-  ]
+  ],
+  "version": "1.0.0",
+  "license": "mit"
 }

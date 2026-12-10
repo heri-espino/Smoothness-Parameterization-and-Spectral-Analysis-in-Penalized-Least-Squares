@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite this compendium and the version of trendestimation used."
 type: software
+version: 1.0.0
+license: MIT
 title: "Smoothness Parameterization and Spectral Analysis in Penalized Least Squares — Research Compendium"
 authors:
   - given-names: Heriberto
