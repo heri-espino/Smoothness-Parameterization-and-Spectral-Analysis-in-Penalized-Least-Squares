@@ -13,6 +13,10 @@ authors:
     family-names: Cortés-Toto
     affiliation: Universidad de las Américas Puebla
     orcid: https://orcid.org/0000-0003-0893-6455
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25031200
+    description: "Zenodo identifier displayed by the repository integration; see the record for version details."
 repository-code: https://github.com/heri-espino/Smoothness-Parameterization-and-Spectral-Analysis-in-Penalized-Least-Squares
 keywords:
   - penalized least squares

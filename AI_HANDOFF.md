@@ -9,3 +9,7 @@ Archive commit `2a6a693f016db72075c906217c2e277e1825790d`: 104 upstream Git blob
 ## Release preparation
 
 Prepared version 1.0.0 metadata and RELEASE_NOTES.md. The metadata mirrors the existing MIT LICENSE; confirm that the license covers all compendium materials and that both authors approve archival publication before publishing. Enable Zenodo integration before publishing the GitHub release. No DOI or release has been created by this metadata update.
+
+## Zenodo citation and release reconciliation
+
+The repository integration displays DOI `10.5281/zenodo.25031200` (confirmed in the authenticated Zenodo settings page). Its exact DOI scope could not be verified from the public record endpoint. Both original tags `v1.0.0` and `v1.0.1` refer to `a52e1439c46c1ae25fbe6588b5827796b6cf2c09`; retain that commit and the original tags to preserve archival provenance. Prefer editing the canonical GitHub release in place rather than republishing an already archived version. The DOI citation and badge are documentation-only changes to main. Do not claim that a newly tagged commit is the existing Zenodo deposit.

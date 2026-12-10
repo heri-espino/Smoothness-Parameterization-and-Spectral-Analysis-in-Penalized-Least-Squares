@@ -1,4 +1,6 @@
-# Smoothness Parameterization and Spectral Analysis in Penalized Least Squares
+# Smoothness Parameterization and Spectral Analysis in Penalized Least Squares 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25031200.svg)](https://doi.org/10.5281/zenodo.25031200)
 
 **Heriberto Espino-Montelongo and Daniela Cortés-Toto**  
 Universidad de las Américas Puebla (UDLAP), Mexico
@@ -85,14 +87,14 @@ provenance/            Selected criterion-comparison scripts and original record
 verification/          Supplemental mathematical verification material
 scripts/               Archive verification and import utilities
 CITATION.cff           Citation metadata for this compendium
-.zenodo.json           Metadata for a future Zenodo release
+.zenodo.json           Zenodo deposit metadata
 ~~~
 
 The original numerical results are retained; no new simulation or benchmark is implied by their transfer. File hashes and exact upstream Git revisions provide provenance. See the [byte-level archive inventory](archive_inventory.json) for every imported file.
 
 ## 5. Citation and availability
 
-Please cite both the research compendium (for the paper-specific results) and the version of the trendestimation library used (for the software). DOI links will be added once the corresponding Zenodo records are published. No DOI has been assigned in this repository yet. See [citation instructions](docs/citation.md).
+Please cite both the research compendium (for the paper-specific results) and the version of the trendestimation library used (for the software). The research compendium is archived through Zenodo ([DOI: 10.5281/zenodo.25031200](https://doi.org/10.5281/zenodo.25031200)). Use the version-specific DOI shown on the record for exact replication; the software has a separate citation. See [citation instructions](docs/citation.md).
 
 The data are synthetic. No external observational dataset is required. Historical scripts and manifests are retained under their original names; the paper-facing figure captions do not depend on internal experiment identifiers.
 

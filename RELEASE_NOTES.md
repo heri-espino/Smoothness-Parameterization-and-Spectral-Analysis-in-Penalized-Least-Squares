@@ -1,6 +1,6 @@
 # Research Compendium v1.0.0
 
-First versioned release of the research materials accompanying *Smoothness Parameterization and Spectral Analysis in Penalized Least Squares*, by Heriberto Espino-Montelongo and Daniela Cortés-Toto.
+Canonical GitHub release of the research materials accompanying *Smoothness Parameterization and Spectral Analysis in Penalized Least Squares*, by Heriberto Espino-Montelongo and Daniela Cortés-Toto.
 
 ## Contents
 
@@ -16,4 +16,4 @@ The original 104 archived files have been checked against their source Git ident
 
 The general-purpose [trendestimation library](https://github.com/trendestimation/trendestimation) is maintained and cited independently.
 
-This release is intended for archival preservation through Zenodo. It contains research support materials, not the journal article itself.
+**Zenodo research compendium:** [10.5281/zenodo.25031200](https://doi.org/10.5281/zenodo.25031200). See the Zenodo record for version details. It contains research support materials, not the journal article itself.

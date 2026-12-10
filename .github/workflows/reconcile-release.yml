@@ -1,0 +1,30 @@
+name: Reconcile canonical research release
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/reconcile-release.yml]
+permissions:
+  contents: write
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check immutable archived source and update release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-list -n 1 v1.0.0)" = "a52e1439c46c1ae25fbe6588b5827796b6cf2c09"
+          test "$(git rev-list -n 1 v1.0.1)" = "a52e1439c46c1ae25fbe6588b5827796b6cf2c09"
+          gh release edit v1.0.0 --title "Smoothness Parameterization and Spectral Analysis in Penalized Least Squares — v1.0.0" --notes-file RELEASE_NOTES.md --latest
+          # Delete only the redundant release listing; preserve its historical tag
+          # and any permanent Zenodo record. Do not emit a new release event.
+          if gh release view v1.0.1 --json tagName >/dev/null 2>&1; then
+            gh release delete v1.0.1 --yes
+          fi
+          gh release list --limit 10
