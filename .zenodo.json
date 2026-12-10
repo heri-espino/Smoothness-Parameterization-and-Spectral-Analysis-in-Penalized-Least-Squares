@@ -1,0 +1,24 @@
+{
+  "title": "Smoothness Parameterization and Spectral Analysis in Penalized Least Squares — Research Compendium",
+  "upload_type": "software",
+  "description": "Research compendium for finite-difference penalized least squares: synthetic observations, frozen numerical outputs, executable notebook, original scripts, verification code and publication figures.",
+  "creators": [
+    {
+      "name": "Espino-Montelongo, Heriberto",
+      "affiliation": "Universidad de las Américas Puebla",
+      "orcid": "0009-0009-1230-2931"
+    },
+    {
+      "name": "Cortés-Toto, Daniela",
+      "affiliation": "Universidad de las Américas Puebla",
+      "orcid": "0000-0003-0893-6455"
+    }
+  ],
+  "keywords": [
+    "penalized least squares",
+    "smoothness index",
+    "spectral analysis",
+    "cross-validation",
+    "reproducibility"
+  ]
+}

@@ -1,0 +1,6 @@
+* text=auto
+experiments/** -text
+figures/** -text
+provenance/** -text
+verification/** -text
+LICENSE -text

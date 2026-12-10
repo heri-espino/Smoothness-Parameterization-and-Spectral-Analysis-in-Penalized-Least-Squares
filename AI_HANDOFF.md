@@ -1,0 +1,3 @@
+# Handoff
+
+Upstream snapshot: heri-espino/trendestimation @ 486675f8caa8ecf097a5c410d9e1e641a432f727, paper/csda-numerical-methods-for-cv-I. Scope: unweighted Part I only, four-point witness, sine illustration, criterion comparison, numbered experiments 001–003, final publication dashboard, supporting verification sources. Import preserves exact Git bytes and inventory; no numerical study rerun. Upstream PR #174 is separate and not merged here. Check CI and archive hashes before release. Confirm license coverage, both authors' metadata and submission declarations before publication. Two Zenodo DOIs are pending; add them to manuscript and citation files after release.

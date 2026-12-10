@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this compendium and the version of trendestimation used."
+type: software
+title: "Smoothness Parameterization and Spectral Analysis in Penalized Least Squares — Research Compendium"
+authors:
+  - given-names: Heriberto
+    family-names: Espino-Montelongo
+    affiliation: Universidad de las Américas Puebla
+    orcid: https://orcid.org/0009-0009-1230-2931
+  - given-names: Daniela
+    family-names: Cortés-Toto
+    affiliation: Universidad de las Américas Puebla
+    orcid: https://orcid.org/0000-0003-0893-6455
+repository-code: https://github.com/heri-espino/Smoothness-Parameterization-and-Spectral-Analysis-in-Penalized-Least-Squares
+keywords:
+  - penalized least squares
+  - smoothness index
+  - spectral analysis
+  - cross-validation
