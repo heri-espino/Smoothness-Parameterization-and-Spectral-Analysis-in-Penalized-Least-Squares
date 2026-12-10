@@ -88,10 +88,14 @@ CITATION.cff           Citation metadata for this compendium
 .zenodo.json           Metadata for a future Zenodo release
 ~~~
 
-The original numerical results are retained; no new simulation or benchmark is implied by their transfer. File hashes and exact upstream Git revisions provide provenance.
+The original numerical results are retained; no new simulation or benchmark is implied by their transfer. File hashes and exact upstream Git revisions provide provenance. See the [byte-level archive inventory](archive_inventory.json) for every imported file.
 
 ## 5. Citation and availability
 
 Please cite both the research compendium (for the paper-specific results) and the version of the trendestimation library used (for the software). DOI links will be added once the corresponding Zenodo records are published. No DOI has been assigned in this repository yet. See [citation instructions](docs/citation.md).
 
 The data are synthetic. No external observational dataset is required. Historical scripts and manifests are retained under their original names; the paper-facing figure captions do not depend on internal experiment identifiers.
+
+## Verification record
+
+The [initial archive import and validation workflow](https://github.com/heri-espino/Smoothness-Parameterization-and-Spectral-Analysis-in-Penalized-Least-Squares/actions/runs/48460485789) completed successfully: **104 exact archived files**, 19,243,366 bytes, **15 tests passed**, and all cells of the initial notebook executed. The inventory was independently compared with the committed Git tree; all 104 original blob IDs matched. The separate verification workflow initially ran before the archive was imported and failed because the inventory was not yet present; the import itself succeeded. See [Actions](https://github.com/heri-espino/Smoothness-Parameterization-and-Spectral-Analysis-in-Penalized-Least-Squares/actions) for current notebook verification. No numerical experiment was rerun.
