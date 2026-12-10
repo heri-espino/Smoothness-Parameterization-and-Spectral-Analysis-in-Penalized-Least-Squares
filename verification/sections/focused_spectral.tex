@@ -1,0 +1,34 @@
+\section{Spectral computation and smoothing-parameter search}\label{sec:algorithms}
+\subsection{Which spectral quantities are needed?}
+The smoother, leverage complements and smoothness depend on the positive right singular vectors and their squared singular values, not on the left singular basis. For a nonzero fixed reference only the vector $g$ is additionally needed. From $D_dV=U\Sigma$,
+\begin{equation}\label{eq:right-reference}
+g=\diag(\rho)^{-1}V^\top D_d^\top\mathbf1_r.
+\end{equation}
+For $\mu=0$, the reference projection is unnecessary; smoothness inversion alone requires only the positive eigenvalues. The current library uses a full SVD and obtains $g$ through the left singular coordinates, avoiding the potentially sensitive division by small $\rho_j$ in \eqref{eq:right-reference}.
+
+\paragraph{Right-only preparation.}
+Since $D_d^\top D_d=V\diag(\rho)V^\top$, the identity
+\[
+H_\lambda=I-V\diag(w)V^\top
+\]
+requires only the positive eigenpairs $(\rho_j,v_j)$ of $Q_d$, equivalently the positive singular values and right singular vectors of $D_d$. These can be obtained directly with the Linear Algebra Package (LAPACK) routine \texttt{DGESVD} (\texttt{JOBU=N}, \texttt{JOBVT=S}) \citep{lapack_dgesvd_docs}, without truncating any positive mode. Compared with a two-sided reduced SVD, singular-vector output storage decreases from $r^2+nr$ to $nr$ entries, a reduction factor $1+r/n=2-d/n$. In an idealized additive cost model with shared work $T_0>0$ and equal work $T_v$ per singular-vector side, the preparation speedup is
+\[
+\frac{T_0+2T_v}{T_0+T_v}<2,
+\]
+approaching two only when shared work is negligible. Both dense routes retain $O(nr^2)$ preparation complexity. This is a conditional cost model, not a measured runtime ratio; for $\mu\ne0$, forming the reference projection in \eqref{eq:right-reference} also incurs work and numerical sensitivity.
+
+Alternatively, one can compute the positive eigenpairs of the symmetric banded $Q_d$. This gives the same exact $H_\lambda$ and criteria, without computing $U$. The distinction is numerical: writing $\kappa_+$ for the ratio of largest to smallest positive singular values,
+\begin{equation}\label{eq:gram-conditioning}
+\kappa_+(Q_d)=\kappa_+(D_d)^2.
+\end{equation}
+An eigensolver on explicitly formed $Q_d$ may therefore lose relative accuracy in small positive eigenvalues \citep{golubreinsch1970,golubvanloan2013}. This motivates direct SVD, not a general claim that it is faster or more accurate than every structured eigensolver. The nullspace is accounted for exactly; unlike optional low-rank truncation \citep{biessy2026}, no positive modes are discarded.
+
+
+\paragraph{AI-assisted software development.}
+OpenAI ChatGPT was used as a coding assistant in developing selected
+reproducibility notebooks, numerical benchmark scripts, and associated
+tests. The model version used in these historical development interactions
+was not consistently retained in the project records. The corresponding
+author reviewed, executed, and tested the resulting code and independently
+checked the numerical outputs. The authors remain responsible for the
+methods, results, and interpretation.

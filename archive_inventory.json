@@ -1,0 +1,734 @@
+{
+  "source_repository": "https://github.com/heri-espino/trendestimation",
+  "source_commit": "486675f8caa8ecf097a5c410d9e1e641a432f727",
+  "files": [
+    {
+      "path": "LICENSE",
+      "source_path": "LICENSE",
+      "git_blob": "555026cd124ea67bb6707beaa3c8d7d7e1a70275",
+      "size": 1084,
+      "sha256": "9a6b9d14c84b93fc2423f1ff969f52dada2070a176472103ad7b4812fd405407"
+    },
+    {
+      "path": "experiments/experiment001/README.md",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/README.md",
+      "git_blob": "84ff28ebf02b0dea3f94d35d5e9b00a87685aacb",
+      "size": 1610,
+      "sha256": "67e269655565ca6fb83502cec12426f07ddace9e027aa40bbf8436189c767b7e"
+    },
+    {
+      "path": "experiments/experiment001/outputs/all_order_selections.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/all_order_selections.csv",
+      "git_blob": "d920c7f98b4bee0b74debb82aee2c2de6869932b",
+      "size": 5809,
+      "sha256": "5a4b585d735a0c72dd0068a00afe4132f7c809b74392b33a21935b82969fc635"
+    },
+    {
+      "path": "experiments/experiment001/outputs/figure_fonts.txt",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/figure_fonts.txt",
+      "git_blob": "0df94257fe66f06bd6932dd0405870aceecd889c",
+      "size": 473,
+      "sha256": "f9a7c7e2c445bc824502844ea19fe334a0520c8464c563e999fa105164c627b3"
+    },
+    {
+      "path": "experiments/experiment001/outputs/findings.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/findings.tex",
+      "git_blob": "2ca77aeb72ba87e71e549964ef0957dd73fbb926",
+      "size": 337,
+      "sha256": "9107fb4a537ccdae78e0a34e95b752cb50e00453dc7e1e010713f32aa657d1ea"
+    },
+    {
+      "path": "experiments/experiment001/outputs/fits_forecasts.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/fits_forecasts.csv",
+      "git_blob": "6a41fa50eebf0c64aec674d1b61bbd23e5c16214",
+      "size": 49996,
+      "sha256": "6ffba9d7229e9580d983e1d423e025e0943c63cdb6a8f6f7c4f851bae163df8c"
+    },
+    {
+      "path": "experiments/experiment001/outputs/manifest.json",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/manifest.json",
+      "git_blob": "47f5f69ba6bd7e774bbe9b7f77341c16bf3f3703",
+      "size": 6120,
+      "sha256": "047dd698b2474d9fa8e035e00f25ea2c21e25e2785d3fd76230be270709a6004"
+    },
+    {
+      "path": "experiments/experiment001/outputs/order_forecast.pdf",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/order_forecast.pdf",
+      "git_blob": "57cad30820e5707b4c0f974888827d26d6c1ee9e",
+      "size": 32975,
+      "sha256": "e4a260c035b0092c0e672a43a7a3f3ad2eea12e4f7e50c0b8e1b342443db1a39"
+    },
+    {
+      "path": "experiments/experiment001/outputs/order_forecast.png",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/order_forecast.png",
+      "git_blob": "6bed3b57013b4bb7c948e32c4f16bd7eeb737657",
+      "size": 287349,
+      "sha256": "7962d48bc8fb80e15b644f2f1ce0579e991e91510863d8f716ed689607cafb02"
+    },
+    {
+      "path": "experiments/experiment001/outputs/order_forecast.svg",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/order_forecast.svg",
+      "git_blob": "5a15ad4ce0c1c75f683678e82cce28aaaa946941",
+      "size": 108755,
+      "sha256": "3c9260fc8edc815d4d7501a1bbd21ec4761a9d7275637df8062bcec161da58a7"
+    },
+    {
+      "path": "experiments/experiment001/outputs/paper_fonts.txt",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/paper_fonts.txt",
+      "git_blob": "92c9b85b78e1cec93975a82cb6b690e14cecbd54",
+      "size": 2447,
+      "sha256": "f508487575b3f103f383f2a8ffad68ee36fb670e6e0d219fa12f5605c94a76aa"
+    },
+    {
+      "path": "experiments/experiment001/outputs/pdfinfo.txt",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/pdfinfo.txt",
+      "git_blob": "3fb267f291e4cb64ff4e592b151947fbb18ace48",
+      "size": 759,
+      "sha256": "23976afd48c79b4e9f5dd89c77d4b37611eeb065655025abefd51a9b925ce01d"
+    },
+    {
+      "path": "experiments/experiment001/outputs/profiles.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/profiles.csv",
+      "git_blob": "1c3e29f7ae60977d0fe5b3ee7b7db83dc3c8c3b0",
+      "size": 4423406,
+      "sha256": "9b7d02d4d8dbccd98a90ee01580d2f0f86258a91e587d606704dcc83f4039e28"
+    },
+    {
+      "path": "experiments/experiment001/outputs/refined_candidates.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/refined_candidates.csv",
+      "git_blob": "a205ca444a5ced75e17d605ef0950e87eabb65cf",
+      "size": 25844,
+      "sha256": "f1042433515a1d766aba1d7f577b1ac9a0150d3c849cacee76ffb32daa32c9c3"
+    },
+    {
+      "path": "experiments/experiment001/outputs/selection_table.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/selection_table.tex",
+      "git_blob": "a6addd43d32bdb3da6b3cf91db4d23190a44188c",
+      "size": 1728,
+      "sha256": "9e05137d1585268cca98ec3acab3b1aff9f46a3c97ab647d4db9cb5ea2e191f6"
+    },
+    {
+      "path": "experiments/experiment001/outputs/series.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/outputs/series.csv",
+      "git_blob": "6ef9ad1bb6f6ea29f145f5900a88302cb9c5dccc",
+      "size": 4589,
+      "sha256": "7133f7ef959e58f41fabe9ab1abd14c5e54d335500ed95c9c38670a96b59ebf3"
+    },
+    {
+      "path": "experiments/experiment001/run.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment001/run.py",
+      "git_blob": "5bfe8a078371e4276f33bde5ec07328e1b58b429",
+      "size": 11302,
+      "sha256": "67cfe3f5a440b83a821e24630e62b15cd4b2c2df4c162c11fa4928a06e9ff6db"
+    },
+    {
+      "path": "experiments/experiment002/README.md",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/README.md",
+      "git_blob": "8538c6fce0d3d00889fdb11b9d15e18575760385",
+      "size": 4095,
+      "sha256": "b003052750e199cf8d365e37abf6d8a099c4394ec03132f110e4e0b445503f00"
+    },
+    {
+      "path": "experiments/experiment002/outputs/all_order_selections.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/all_order_selections.csv",
+      "git_blob": "d8d4002fa65b73ab218e6ee3ac6916fd2b0d43b0",
+      "size": 12849,
+      "sha256": "45ac259085bf5000a88939e2474808e211e6d803f04b92d32c9ef03b586e289a"
+    },
+    {
+      "path": "experiments/experiment002/outputs/figure_fonts.txt",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/figure_fonts.txt",
+      "git_blob": "0173291cdaf8cc168d02b847c5209babd24cefcc",
+      "size": 473,
+      "sha256": "b62d9b3ac73f700a158c3bd27baa7bde7584dde64a6851c334f1d5b2d24ec00d"
+    },
+    {
+      "path": "experiments/experiment002/outputs/figure_pdfinfo.txt",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/figure_pdfinfo.txt",
+      "git_blob": "fa0addb98ea0b2ea79ab0ba88526373e3cde48dd",
+      "size": 492,
+      "sha256": "f8b9488a90470e6105a635f37f95e0e9f73d8c766423c183e239c733acf5c13f"
+    },
+    {
+      "path": "experiments/experiment002/outputs/findings.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/findings.tex",
+      "git_blob": "5c24ea7d4dcdc4830878ee88e6540b113330027f",
+      "size": 479,
+      "sha256": "5f91cc42f9003ec4e1f9704dddd611702255b96f50508f4ea2dafd8b85385f9e"
+    },
+    {
+      "path": "experiments/experiment002/outputs/fits_forecasts.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/fits_forecasts.csv",
+      "git_blob": "dde10607b520d729c62863fc35c8c02bcc470e02",
+      "size": 70837,
+      "sha256": "6c722a1b9e8d261c93b77ff65f039d0efc9c72d8a08272cc9da8e13e2c6e5765"
+    },
+    {
+      "path": "experiments/experiment002/outputs/forecast_coefficients.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/forecast_coefficients.csv",
+      "git_blob": "737e3b3f2276400f46164045fe79d76bebfe9325",
+      "size": 1352,
+      "sha256": "414995306c3340860682dca9df49a160a6e5188f461f701ed7168903dfd4ba24"
+    },
+    {
+      "path": "experiments/experiment002/outputs/forecast_curve.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/forecast_curve.csv",
+      "git_blob": "2d0afe3c8dcc2fede15a541e874132a41a958d76",
+      "size": 124225,
+      "sha256": "20ffd3fb19db44e328bc4c4cbcfa7d5155dda658a81e56628b7a74b248f165bb"
+    },
+    {
+      "path": "experiments/experiment002/outputs/manifest.json",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/manifest.json",
+      "git_blob": "a5ef7986a5e9f7ced834b5d579aaaab523f5dea8",
+      "size": 12373,
+      "sha256": "2b59a54babe48893a5a7771c076b2a55ba29e9388386a07e869431acf55fd2e2"
+    },
+    {
+      "path": "experiments/experiment002/outputs/order_forecast.pdf",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/order_forecast.pdf",
+      "git_blob": "2e7cdb162ec382da2868f3446308b33289af205b",
+      "size": 29318,
+      "sha256": "c366ab52fc6a94ff9d916f1f711810531d7f73e1fdc3735b1daa7c02ab9dc742"
+    },
+    {
+      "path": "experiments/experiment002/outputs/order_forecast.png",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/order_forecast.png",
+      "git_blob": "fe0c3f1858ac8ddd898f939b3b4e01a41e2b42d9",
+      "size": 363285,
+      "sha256": "3c7d1e6028258cd97e45471d0befd5aaf10467b035891d21e7dd9dca0c60d65a"
+    },
+    {
+      "path": "experiments/experiment002/outputs/order_forecast.svg",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/order_forecast.svg",
+      "git_blob": "9bd649f6b98555794b94c6adad73104a2cae392a",
+      "size": 105177,
+      "sha256": "85c4b8c4b2e36124ef01367d343a16e90bb071a6bb85a1a93360ba1ce5ee1dcf"
+    },
+    {
+      "path": "experiments/experiment002/outputs/profiles.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/profiles.csv",
+      "git_blob": "52611c7b99edda86254e58431f8fa15cc77d7998",
+      "size": 5317250,
+      "sha256": "7bf2ff0104f2d777bb0e2f43a60a70832348907a11b6aab66b5e09e42a3839fc"
+    },
+    {
+      "path": "experiments/experiment002/outputs/refined_candidates.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/refined_candidates.csv",
+      "git_blob": "d3638d67880ef890ec67d84ad81bc692715fd0cb",
+      "size": 27495,
+      "sha256": "5d7b99fef7dcb29ff479e5b09f6d3ea2e49737379a289e16b4fed93e497ad633"
+    },
+    {
+      "path": "experiments/experiment002/outputs/selection_table.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/selection_table.tex",
+      "git_blob": "a2f397fc1faa58d1c856736d982cffb7e780fdfd",
+      "size": 2235,
+      "sha256": "7a32ce7c61a0ac866740e9d9e77b72dcedd64f5d5c422643803db0eeac0998c3"
+    },
+    {
+      "path": "experiments/experiment002/outputs/series.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/outputs/series.csv",
+      "git_blob": "1df79b72d4c5205bfb44231a5d3e471957894265",
+      "size": 5205,
+      "sha256": "48a0295d6c9c944e1b757a82615b6aed41c8dfd95363745fef8ae73eb1eb8bdb"
+    },
+    {
+      "path": "experiments/experiment002/run.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/run.py",
+      "git_blob": "3499e8a085b8b407d4ece6a0a09d793eaca844dd",
+      "size": 21889,
+      "sha256": "ef2196e5805651aa27676aa1d09d9210f74389e191d263d9b0144c41d8d43909"
+    },
+    {
+      "path": "experiments/experiment002/test_outputs.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment002/test_outputs.py",
+      "git_blob": "727e7c3878acbfdd1e3cfcc8091f7c113cce5634",
+      "size": 2560,
+      "sha256": "b4c92d886d5661c11b87d1109a340ac838ee23c9f4e7db4ffde5738a28959494"
+    },
+    {
+      "path": "experiments/experiment003/README.md",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/README.md",
+      "git_blob": "346429c23cbb77e0fd2c6deb50f30da3ca0b3545",
+      "size": 5785,
+      "sha256": "ae47ec0c8a054f8833578866e7ce5aa4633de5f9f23ace58bb9c837bd58f98d5"
+    },
+    {
+      "path": "experiments/experiment003/outputs/all_order_selections.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/all_order_selections.csv",
+      "git_blob": "1d0afc37d5621ed5f94c4094da5f3c3b219c3c0d",
+      "size": 11812,
+      "sha256": "677dac8a6a52e1f4f50ed8e68da4f67ace2a0484ea991df62f79562892670cc0"
+    },
+    {
+      "path": "experiments/experiment003/outputs/figure_fonts.txt",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/figure_fonts.txt",
+      "git_blob": "6b25637af17910cf1a87b31c8cdae30f65198fa0",
+      "size": 473,
+      "sha256": "44edf680eab491318a5e3bc429dcb3e9afa33314f47c658c3b4ad61735cbec0a"
+    },
+    {
+      "path": "experiments/experiment003/outputs/figure_pdfinfo.txt",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/figure_pdfinfo.txt",
+      "git_blob": "91f4a3744e76e2148385f3f2dceafc2f2769422b",
+      "size": 492,
+      "sha256": "2ab246fc4ea0ba323e7e3b2121c96c64ca010c9e069799ea48d10ccd9f923d2c"
+    },
+    {
+      "path": "experiments/experiment003/outputs/findings.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/findings.tex",
+      "git_blob": "b3083f89bbf3d782c0d5f1585ac05b3ccac1d905",
+      "size": 637,
+      "sha256": "e77ead8d99e5c6c732abb17019b78c118ab8abeaf3ad08a6964a590a092968d0"
+    },
+    {
+      "path": "experiments/experiment003/outputs/fits_forecasts.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/fits_forecasts.csv",
+      "git_blob": "28ab4b0f6798f4368eae522a4d696fbc942c8c41",
+      "size": 62075,
+      "sha256": "ca217e2de9293e5bc9c2c7c5d5131652d9225883f727332f4dcae450278b99fe"
+    },
+    {
+      "path": "experiments/experiment003/outputs/forecast_coefficients.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/forecast_coefficients.csv",
+      "git_blob": "92227f40b7a4cbb0e2493267f85f05f754646071",
+      "size": 1325,
+      "sha256": "e0982ea9771b5193e46ff5f42dfa99c42f8abe93104c5550d8a81dcaadea8e8c"
+    },
+    {
+      "path": "experiments/experiment003/outputs/forecast_curve.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/forecast_curve.csv",
+      "git_blob": "a16226aabddd4c3c9664a3a57302ed6415ed864b",
+      "size": 124729,
+      "sha256": "7495c37b288e6112e33d538a6c1fed5aad8562989bc3125bf8e11ab2c5b76b01"
+    },
+    {
+      "path": "experiments/experiment003/outputs/manifest.json",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/manifest.json",
+      "git_blob": "23677a0c1dac283afa4c503eb10b17ca57b5943f",
+      "size": 11767,
+      "sha256": "bcc1a9959dadb7b376ea018319361829020e208cbe8bed0ee5409a55991f9222"
+    },
+    {
+      "path": "experiments/experiment003/outputs/max_smoothness_fits.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/max_smoothness_fits.csv",
+      "git_blob": "32c7bd7ff77436bf6ef6d222770f7fbdc48328ed",
+      "size": 11334,
+      "sha256": "5c2ed1d3b7e26b0d8ad03dcdc90a6d8660821d049a92fbfbc782c7ecc9a00a72"
+    },
+    {
+      "path": "experiments/experiment003/outputs/order_forecast.pdf",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/order_forecast.pdf",
+      "git_blob": "1e4c7e9645806302b9ddd837b8cdb9f723e4476b",
+      "size": 29618,
+      "sha256": "a78f5581da632cb2146c4e0de3d77d67e6d5842263f9ad86dc5c66540e3ac5a2"
+    },
+    {
+      "path": "experiments/experiment003/outputs/order_forecast.png",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/order_forecast.png",
+      "git_blob": "55d5a7e74ce5196809e37ce1fa2b811581c58bdd",
+      "size": 309760,
+      "sha256": "4ebc3603b1109f59b3aa47ec35259a3dd6d75551f3e2714747baafd641c7e84c"
+    },
+    {
+      "path": "experiments/experiment003/outputs/order_forecast.svg",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/order_forecast.svg",
+      "git_blob": "99139c00c6792cf084b9794ae945503b9d34b1ae",
+      "size": 103872,
+      "sha256": "5fcecaa91819bb71bfc0da4640b760e90b4a9380739463644a2b97a131503554"
+    },
+    {
+      "path": "experiments/experiment003/outputs/profiles.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/profiles.csv",
+      "git_blob": "1ba05eec79739124f1849de853a063dffce04a95",
+      "size": 6068100,
+      "sha256": "4693501243e8ec29856fce3eb99919f7af018cabf9ec0dc9af38cfdba468dc8b"
+    },
+    {
+      "path": "experiments/experiment003/outputs/refined_candidates.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/refined_candidates.csv",
+      "git_blob": "ce36a2ff4fac10750779967c6c206382f6064cd9",
+      "size": 8238,
+      "sha256": "9f86c30a858d8e0f47f73bc86327eaf24a06e3b66b330ae2ac71c24ddc486d35"
+    },
+    {
+      "path": "experiments/experiment003/outputs/selection_table.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/selection_table.tex",
+      "git_blob": "d7eada39095f2b6bca1848bbf72a4b9a714ca8b6",
+      "size": 2350,
+      "sha256": "6bb9f639d32a64f512406971af156a80c4f8dd0db4d1c0a6d44df8d92ec2fa26"
+    },
+    {
+      "path": "experiments/experiment003/outputs/series.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/outputs/series.csv",
+      "git_blob": "baf91332484b8b096157feba3bed2c6588cb8e28",
+      "size": 4557,
+      "sha256": "8d1bf859999bcebe5ba6fa708c3c16610ad8b2070ea4a10e70c3a7493fb9d8d1"
+    },
+    {
+      "path": "experiments/experiment003/run.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/run.py",
+      "git_blob": "f29e05fed2bedddba5111c57e62cd5df2044fe72",
+      "size": 25267,
+      "sha256": "c2e6be31b1ea8042dc01225707f838b37f1f086b7e62f5696e3f7e3451d8f144"
+    },
+    {
+      "path": "experiments/experiment003/test_outputs.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/experiments/experiment003/test_outputs.py",
+      "git_blob": "0b3e942cba1b98d432b78766f2bcff3d67d06474",
+      "size": 4057,
+      "sha256": "8dc6738e59b90f596c4d77dd305deb4e6d5157eb112e72e53842c3c5ef396102"
+    },
+    {
+      "path": "figures/cv_noisy_sine/cv_noisy_sine.json",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_noisy_sine/cv_noisy_sine.json",
+      "git_blob": "2d0a94e9adb8970b61b59b44aecc82fbaee31259",
+      "size": 2262,
+      "sha256": "a61fb7b55a086ded5c5013f5814dee47b7c4741d7969fdd4684ef745d9c069b6"
+    },
+    {
+      "path": "figures/cv_noisy_sine/cv_noisy_sine.pdf",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_noisy_sine/cv_noisy_sine.pdf",
+      "git_blob": "e3a643f35dbd7b783387633ec6a4bc16a2098fff",
+      "size": 26955,
+      "sha256": "eec1b0755ddfbfa6e84d696c90da069841ad4c219cd4e40755baf99da4ee54df"
+    },
+    {
+      "path": "figures/cv_noisy_sine/cv_noisy_sine.png",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_noisy_sine/cv_noisy_sine.png",
+      "git_blob": "82129e8b249b713add2dfb03bee985a4176394a9",
+      "size": 140862,
+      "sha256": "d2feb8d998c4158a2af3f77456afe17cdbcaa7c98f4cdd52711c5cf032ef0ac1"
+    },
+    {
+      "path": "figures/cv_noisy_sine/cv_noisy_sine.svg",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_noisy_sine/cv_noisy_sine.svg",
+      "git_blob": "057601055c738455c900f2466e55e27e913c96d5",
+      "size": 75289,
+      "sha256": "e8cd0789377d1d715a7aabdeadc3a363f69d259397bdebb0b234e4fd9acd9cb4"
+    },
+    {
+      "path": "figures/cv_noisy_sine/cv_profile.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_noisy_sine/cv_profile.csv",
+      "git_blob": "8121012d8f34a29d5655003f93c8493890c019f7",
+      "size": 71572,
+      "sha256": "2611c3e1d9e7d403183921cbf2395383be22eb4b33719fae517898bde2992fbb"
+    },
+    {
+      "path": "figures/cv_noisy_sine/cv_series.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_noisy_sine/cv_series.csv",
+      "git_blob": "6a687a7af61efc215fcacbc70f2358a5f450db32",
+      "size": 6442,
+      "sha256": "3e589ceac4170db0e416cc1a1575044a4fc86fd3b4ef0c5b8520a1e769c64380"
+    },
+    {
+      "path": "figures/cv_noisy_sine/library_example.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_noisy_sine/library_example.py",
+      "git_blob": "3e62f09d40981a818fdd75dd3234ea33428e8f46",
+      "size": 804,
+      "sha256": "2e3e61d71e894b6220a1e35bc60ba4840bd3118e0c6e87cfa0cc31c53a19a842"
+    },
+    {
+      "path": "figures/cv_noisy_sine/library_example_verification.json",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_noisy_sine/library_example_verification.json",
+      "git_blob": "31cc8109285cca1359f2828dc61026010c3d6cc7",
+      "size": 540,
+      "sha256": "1ff9145eb749937f14caf6fc3860e30cf5c2ecdf987b8b4128996406f8764288"
+    },
+    {
+      "path": "figures/cv_noisy_sine/render.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_noisy_sine/render.py",
+      "git_blob": "6cebc274137b73ada652285601e88eac2bc2a8cd",
+      "size": 5664,
+      "sha256": "0136fcec23156cf06a25485577526d63a4a386307485d39bb265b714f77cabc8"
+    },
+    {
+      "path": "figures/cv_noisy_sine/verify_library_example.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_noisy_sine/verify_library_example.py",
+      "git_blob": "b5181c9708ae3b8d9b6fc35536468c1275c6e8c0",
+      "size": 1202,
+      "sha256": "657e85ef110d25132026a0c18b8c7e361aff39816806c71dd0340b8af16a5a60"
+    },
+    {
+      "path": "figures/cv_nonconvex/cv_nonconvex.json",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_nonconvex/cv_nonconvex.json",
+      "git_blob": "115f1b71e095e16b6baecb3dcfa51607dbf80a08",
+      "size": 2023,
+      "sha256": "205c81195c0c7e405502f630e3ee8e73371b02cd50b87b27468445cd2c82defa"
+    },
+    {
+      "path": "figures/cv_nonconvex/cv_nonconvex.pdf",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_nonconvex/cv_nonconvex.pdf",
+      "git_blob": "8c7fcf69b4424941771aea242681d7a83d1dc12e",
+      "size": 28628,
+      "sha256": "c677fe46ad3e7fbabd555c62f6807264386b88266e7d85c24800e9376c306add"
+    },
+    {
+      "path": "figures/cv_nonconvex/cv_nonconvex.png",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_nonconvex/cv_nonconvex.png",
+      "git_blob": "43f53d9a7460253058e74f2a7033bac916141077",
+      "size": 130150,
+      "sha256": "1eb3bed6a5bef461831813502fdda14d6f3db537f5a28a96d460a9ee219348d0"
+    },
+    {
+      "path": "figures/cv_nonconvex/cv_nonconvex.svg",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_nonconvex/cv_nonconvex.svg",
+      "git_blob": "e0ba04b61d9af3bc53416f2706305f21faa8c109",
+      "size": 87763,
+      "sha256": "3c4308d2508584b6ca91fb1dc81f634d3520656f295f80a836e97601866e33a9"
+    },
+    {
+      "path": "figures/cv_nonconvex/cv_profile.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_nonconvex/cv_profile.csv",
+      "git_blob": "e090234de55aee4f6bf9395c4b974abef451a44e",
+      "size": 21923,
+      "sha256": "9b43c454aa5e2ac8813aa4383f28028dd28b45f49967cfe3d0aa3cc3ac2358a8"
+    },
+    {
+      "path": "figures/cv_nonconvex/cv_series.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_nonconvex/cv_series.csv",
+      "git_blob": "09c79729d017b5ad044a66c6b747846beb7b53dc",
+      "size": 116,
+      "sha256": "0c91f951da88271919aafb8c0a2b9fad9e9635310d156f9bd46af07aca6032fc"
+    },
+    {
+      "path": "figures/cv_nonconvex/render.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/cv_nonconvex/render.py",
+      "git_blob": "8eb20a9a425425bab5342ff74311494b6dbeb6f3",
+      "size": 8766,
+      "sha256": "d006a1963c82051383b01a2a0111b185b7fd970c0d72b0127bc1bf1947131799"
+    },
+    {
+      "path": "figures/order_forecast/README.md",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/order_forecast/README.md",
+      "git_blob": "566f1a3aa588a67c63d64725c9f624ff490237e4",
+      "size": 958,
+      "sha256": "e14fe73a327a49a2b5d2eb251359bec7e2faacaa21fd5211432bdfcf6956eede"
+    },
+    {
+      "path": "figures/order_forecast/fonts.txt",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/order_forecast/fonts.txt",
+      "git_blob": "4b036a92a04c3648d5430f0fbcb6ed9534ea5281",
+      "size": 473,
+      "sha256": "c9d693165641ed66e3030d675f35f8c303f0c84bc871f53d111c213d1ea9ec5c"
+    },
+    {
+      "path": "figures/order_forecast/order_forecast.pdf",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/order_forecast/order_forecast.pdf",
+      "git_blob": "090c6d6cbbd2c130a6f2bf4c6023f20b448bab49",
+      "size": 30018,
+      "sha256": "b6b628d05edff9dd2643b3d63cdebf0a2d8b7b21fd0fcd199a25c79a35e995ff"
+    },
+    {
+      "path": "figures/order_forecast/order_forecast.png",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/order_forecast/order_forecast.png",
+      "git_blob": "2a1d790fc100779ffbf482e83c4a016976a7b254",
+      "size": 229265,
+      "sha256": "a9325307d0fd75feef75ede466dd8c8702135de456d09cb0b33a5d3f7df128d0"
+    },
+    {
+      "path": "figures/order_forecast/order_forecast.svg",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/order_forecast/order_forecast.svg",
+      "git_blob": "077e422599c251f846d82123f9987b0fa306b302",
+      "size": 93377,
+      "sha256": "54530960b0cf95bbe79cba2af5d03703bc42459a903934b1ee7f5f2389d14303"
+    },
+    {
+      "path": "figures/order_forecast/render.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/order_forecast/render.py",
+      "git_blob": "880a207029b0b96fd9f6bcc582073220c0dd0c9e",
+      "size": 8795,
+      "sha256": "b765a23e71f8f72b4850e1d5a8a4af121d489b4fd933509e7e98b5d8711bf490"
+    },
+    {
+      "path": "figures/order_forecast/render_manifest.json",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/order_forecast/render_manifest.json",
+      "git_blob": "9b30117aebaed5e6956425151d309b57f2f1b033",
+      "size": 1557,
+      "sha256": "35d2bf9b1ea6d3f470ab4a788b02bf4564156cfed546fe25f283de88db4b1e05"
+    },
+    {
+      "path": "figures/order_forecast/selection_table.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/order_forecast/selection_table.tex",
+      "git_blob": "cf48162a9b31289a68a07cc9115bd3127ebfa1ba",
+      "size": 1890,
+      "sha256": "767a023bb5611775432086774bff4f5ea67c66d4fda16b6da559214ac1673408"
+    },
+    {
+      "path": "figures/selector_comparison/render.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/selector_comparison/render.py",
+      "git_blob": "1ccc561d8f281f808b8ebaf5f2c6ad55b58eae01",
+      "size": 3613,
+      "sha256": "caa080edf9e62f26823465a8f53fae9c7f09c14c6134283d4b445387b88dde31"
+    },
+    {
+      "path": "figures/selector_comparison/selected_fits.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/selector_comparison/selected_fits.csv",
+      "git_blob": "d5ab699e11bc3f5d4ed48889795183e891dd08b8",
+      "size": 14690,
+      "sha256": "6b172e47dbfe4104da6e2e0d3ec3a948783171fdd58b93af699f5572f49e6c7a"
+    },
+    {
+      "path": "figures/selector_comparison/selector_comparison.pdf",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/selector_comparison/selector_comparison.pdf",
+      "git_blob": "5adf1a991d3f70d607782c351f51ea2cc1de1c72",
+      "size": 31230,
+      "sha256": "41ada982e3b0ac5834a31d4ceffd7d63eeb9e6a8ffa32a6be6ec4543b24bbff4"
+    },
+    {
+      "path": "figures/selector_comparison/selector_comparison.png",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/selector_comparison/selector_comparison.png",
+      "git_blob": "7b38a9911fca2ceb2a6d477d8f34ea96949814df",
+      "size": 158969,
+      "sha256": "98e6a8c41049c80d87875280f59b986cdbb233be04a1efc681d0bc51be8057a3"
+    },
+    {
+      "path": "figures/selector_comparison/selector_comparison.svg",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/selector_comparison/selector_comparison.svg",
+      "git_blob": "fe07322997e1c52d417e56da8eb6406380299a9f",
+      "size": 90921,
+      "sha256": "3cb18e0e0d19ac3b50479e96efccec85e5492ef9a5cf4bfd000ac85640b792c6"
+    },
+    {
+      "path": "figures/selector_comparison/trend_risk_profile.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/figures/selector_comparison/trend_risk_profile.csv",
+      "git_blob": "258a60f76950bd6251cb28b5733f56dad94fbb57",
+      "size": 20022,
+      "sha256": "7839fb5f942756a5c033bd61b9509f740847db085b58aff0b851f06adbc47cc3"
+    },
+    {
+      "path": "provenance/selector-comparison/README.md",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/provenance/selector-comparison/README.md",
+      "git_blob": "ac63f9ea38c90088e16a6f0933cea4084305e999",
+      "size": 2562,
+      "sha256": "765e14615ae3a33f8493d437f38754b22cb23930cbf8271afaae0cfc4f270b78"
+    },
+    {
+      "path": "provenance/selector-comparison/compare_selectors.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/provenance/selector-comparison/compare_selectors.py",
+      "git_blob": "115c7e51eee168ad03cc420dff87cbaea866a7b1",
+      "size": 2598,
+      "sha256": "270cfb6efb47231e8c065c6785bee585c200e26b92213213076e9cf0d69359d5"
+    },
+    {
+      "path": "provenance/selector-comparison/selector_comparison.csv",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/provenance/selector-comparison/selector_comparison.csv",
+      "git_blob": "e33288a621cf852eeb5ff633925e4b7c629b6128",
+      "size": 1477,
+      "sha256": "dacc131485cc1ae758a46634ac3a88d4bce43a10da5d4efd84ced2ec709ed965"
+    },
+    {
+      "path": "provenance/selector-comparison/selector_comparison.json",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/provenance/selector-comparison/selector_comparison.json",
+      "git_blob": "7f4334960513490c7bfd3ecd9d35dc2ff7392526",
+      "size": 5807,
+      "sha256": "8773dd51782822193948079b61d3729e4952b82c07b7983a8c31c8eabbf1c54c"
+    },
+    {
+      "path": "verification/algorithmic_references.bib",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/algorithmic_references.bib",
+      "git_blob": "de6c489e02682dd16fdf8a43eb2076b28859f53e",
+      "size": 10623,
+      "sha256": "d5bccbebe0e2a4c01ce896d40b713d8bca90aaa58572373f024b82957015083f"
+    },
+    {
+      "path": "verification/references.bib",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/references.bib",
+      "git_blob": "65a31405f53cb28aa32d64228478bf9c41890295",
+      "size": 8616,
+      "sha256": "d2b6a97f8981bf38b168ead43ecc19c1231d91b94113658f8b36877386d047aa"
+    },
+    {
+      "path": "verification/sections/appendix_cv_witness.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/sections/appendix_cv_witness.tex",
+      "git_blob": "fd165823384e9d468df919e3e2ba26e978360fbf",
+      "size": 4031,
+      "sha256": "945f46a783ff465f9417bbf413bffa8834662428f9bf689e5ef039770ae2de19"
+    },
+    {
+      "path": "verification/sections/focused_cost.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/sections/focused_cost.tex",
+      "git_blob": "f7be370f35563f819e515ba37963efca4e738b9a",
+      "size": 5211,
+      "sha256": "6c79c741611c011f3c342feeadd90bf3a400b7ee50118e9d12dfad517a45231f"
+    },
+    {
+      "path": "verification/sections/focused_criteria.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/sections/focused_criteria.tex",
+      "git_blob": "e6f4c639beef1e755d09c922ef4c71b0ceaac148",
+      "size": 12037,
+      "sha256": "c653d86bafe7620b812b936b7a2a30eb8efc1fa2a54add253a5ea42b1f12f81b"
+    },
+    {
+      "path": "verification/sections/focused_cv_curvature.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/sections/focused_cv_curvature.tex",
+      "git_blob": "2fe73926093fbc29351bbb99df77fecfb1aece1b",
+      "size": 5113,
+      "sha256": "8ab3620b41e17b8fb899812419a0af767970f149cd68d814d069d909fc6e12fc"
+    },
+    {
+      "path": "verification/sections/focused_model.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/sections/focused_model.tex",
+      "git_blob": "273a91b01659ec38a58731a7fce1a186cade1f2b",
+      "size": 5285,
+      "sha256": "2989c19da57d70bc55d4149d2e45838b3a74502387e504b2d7b8d7922f9a75be"
+    },
+    {
+      "path": "verification/sections/focused_refinement.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/sections/focused_refinement.tex",
+      "git_blob": "fef6839460a2472c65b30d919fc0014bf86cc655",
+      "size": 1940,
+      "sha256": "41f2c53cd49a97f0aef8fb10c7537f34d47c512797cdebb5e657f77e36756179"
+    },
+    {
+      "path": "verification/sections/focused_sine.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/sections/focused_sine.tex",
+      "git_blob": "db8816df6f527e2ea85a069a96b09058e34ac7ed",
+      "size": 3639,
+      "sha256": "34fd41aab5d49d9587b9fa0db946766ac971b2c74571eb83efbb5e35bd3d6eb4"
+    },
+    {
+      "path": "verification/sections/focused_spectral.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/sections/focused_spectral.tex",
+      "git_blob": "cd19d48fbadeed7cf99b9978daaf082e4ce14e17",
+      "size": 3159,
+      "sha256": "18140feaab6fa6d785744984edf0ba02cdc6e06cb18a011bcfbb6cd88b4076c7"
+    },
+    {
+      "path": "verification/sections/selector_order_forecast.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/sections/selector_order_forecast.tex",
+      "git_blob": "e49168b454291b563df5ae70986517aa92383377",
+      "size": 3185,
+      "sha256": "93d305509d33a74ece95434d19dc8439f3df1c30e4d861fb5cddeffafd8b5b04"
+    },
+    {
+      "path": "verification/sections/smoothness.tex",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/sections/smoothness.tex",
+      "git_blob": "be1234b77c49afa604445a4b355080fc965aa9f8",
+      "size": 8341,
+      "sha256": "6326697a622ed76b2f28745f1a49c283eb1b1fce31526d2d85c31015872c5383"
+    },
+    {
+      "path": "verification/tests/test_d3_numeric_svd.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/tests/test_d3_numeric_svd.py",
+      "git_blob": "2126e36875a1765452cfbc8db6d5e5012f5e452c",
+      "size": 3893,
+      "sha256": "24538478a1f21dc244793f982cd00b7008ad04f76ea9ff035f8e443a9b007bde"
+    },
+    {
+      "path": "verification/tests/test_d3_weinert_comparison.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/tests/test_d3_weinert_comparison.py",
+      "git_blob": "52321926819212e7e56a8578cf5be15a5393c81b",
+      "size": 3483,
+      "sha256": "1bfc89fc5383ef99a40a6667aeb4f562827c0caa350d50b3cc13cc15c1cd7c87"
+    },
+    {
+      "path": "verification/tests/test_svd_gram_equivalence.py",
+      "source_path": "paper/csda-numerical-methods-for-cv-I/tests/test_svd_gram_equivalence.py",
+      "git_blob": "3a40295e7462df3face50a04c470b334fbb47df7",
+      "size": 3207,
+      "sha256": "c90fceb15be6586f156f8ea5a40cfdf039e11ba9df880d95649bcf567affd3df"
+    }
+  ]
+}
